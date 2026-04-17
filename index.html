@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arax Demo  | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo">ARAX</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Smart Business Support Services</h1>
+      <p>
+        We provide reliable manpower, facility support, and operational services
+        for modern businesses with a professional and client-focused approach.
+      </p>
+      <a href="services.html" class="btn">Explore Services</a>
+    </div>
+  </section>
+
+ <section class="services-preview reveal">
+    <h2>Our Core Services</h2>
+
+    <div class="cards-container">
+
+      <div class="card">
+        <h3>🔒 Security Services</h3>
+        <p>Professional security solutions for businesses, events, and facilities.</p>
+      </div>
+
+      <div class="card">
+        <h3>🧹 Housekeeping</h3>
+        <p>Maintaining cleanliness and hygiene for offices and buildings.</p>
+      </div>
+
+      <div class="card">
+        <h3>🏢 Facility Management</h3>
+        <p>Complete support for managing infrastructure and operations.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="why-section reveal">
+    <h2>Why Choose Us</h2>
+
+    <div class="why-container">
+
+      <div class="why-box">
+        <h3>Professional Team</h3>
+        <p>Experienced and trained personnel delivering reliable services.</p>
+      </div>
+
+      <div class="why-box">
+        <h3>Quality Service</h3>
+        <p>Focused on maintaining high standards and customer satisfaction.</p>
+      </div>
+
+      <div class="why-box">
+        <h3>Quick Response</h3>
+        <p>Fast and efficient response to client requirements and issues.</p>
+      </div>
+
+      <div class="why-box">
+        <h3>Trusted Support</h3>
+        <p>Long-term service support with consistency and reliability.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="stats-section reveal">
+    <div class="stats-container">
+
+      <div class="stat-box">
+        <h2>150+</h2>
+        <p>Clients Served</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>10+</h2>
+        <p>Years Experience</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>300+</h2>
+        <p>Projects Completed</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Support Available</p>
+      </div>
+
+    </div>
+  </section>
+  <section class="gallery-section reveal ">
+  <h2>Our Work Environment</h2>
+  <div class="gallery-container">
+    <img src="https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&w=900&q=80" alt="Office workspace" />
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Professional team meeting" />
+    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80" alt="Business discussion" />
+  </div>
+  <section class="testimonial-section reveal">
+  <h2>What Our Clients Say</h2>
+
+  <div class="testimonial-container">
+
+    <div class="testimonial-card">
+      <p>"Excellent service and very professional team. Highly recommended."</p>
+      <h4>- Client A</h4>
+    </div>
+
+    <div class="testimonial-card">
+      <p>"Reliable and efficient support. They helped our business operations smoothly."</p>
+      <h4>- Client B</h4>
+    </div>
+
+    <div class="testimonial-card">
+      <p>"Great experience working with them. Quick response and quality service."</p>
+      <h4>- Client C</h4>
+    </div>
+
+  </div>
+  <section class="cta-section reveal">
+  <div class="cta-container">
+
+    <h2>Need Professional Business Support?</h2>
+    <p>We are ready to provide reliable and efficient services for your organization.</p>
+
+    <a href="contact.html" class="cta-btn">Contact Us Now</a>
+
+  </div>
+</section>
+  <footer class="footer">
+    <p> 2026 Arax People Services India Pvt. Ltd.. All Rights Reserved by ARAX People Services India Pvt. Ltd..</p>
+  </footer>
+
+  <script>
+  const reveals = document.querySelectorAll(".reveal");
+
+  function revealOnScroll() {
+    reveals.forEach((element) => {
+      const windowHeight = window.innerHeight;
+      const elementTop = element.getBoundingClientRect().top;
+      const revealPoint = 100;
+
+      if (elementTop < windowHeight - revealPoint) {
+        element.classList.add("active");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", revealOnScroll);
+  window.addEventListener("load", revealOnScroll);
+</script>
+<button id="topBtn">
+  <span>↑</span>
+</button>
+<script>
+  let topBtn = document.getElementById("topBtn");
+
+  window.onscroll = function () {
+    if (document.documentElement.scrollTop > 200) {
+      topBtn.classList.add("show");
+    } else {
+      topBtn.classList.remove("show");
+    }
+  };
+
+  topBtn.onclick = function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  };
+</script>
+</script>
+</body>
+</html>
